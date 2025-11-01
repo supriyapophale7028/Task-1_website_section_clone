@@ -1,0 +1,110 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+
+.app-logo{
+display: flex;
+background-color: black;
+padding: 50px 50px;
+color: white;
+gap: 260px;
+height: 100px;
+}
+.my-header{
+display: flex;
+gap: 70px;
+cursor: pointer;
+
+}
+
+
+.btn-head{
+height: 50px;
+width: 150px;
+border-radius: 5px;
+background-color: blue;
+font-weight: bold;
+border: none;
+cursor: pointer;
+color: white;
+}
+.hero{
+display: flex;
+background-color: black;
+color: white;
+gap: 50px;
+padding: 0 50px;
+height: 70px;
+
+}
+.hero a{
+text-decoration: none;
+    color: white;
+    
+}
+.agency{
+background-color: black;
+color: blue;
+padding: 0 50px;
+font-weight: bold;
+}
+.middle{
+background-color: black;
+color: white;
+padding: 0 50px;
+
+}
+
+.img{
+display: flex;
+background-color: black;
+justify-content: space-between;
+}
+.img img{
+height: 600px;
+
+
+
+}
+.para-1{
+color: blue;
+font-size: 20px;
+
+
+}
+.para-2{
+font-size: 20px;
+margin: 40px 0;
+
+
+}
+
+
+.middle h1{
+font-size: 100px;
+
+
+}
+.btn{
+display: flex;
+gap: 20px;
+}
+
+.home{
+display: flex;
+background-color: black;
+color: white;
+gap: 20px;
+padding: 20px 50px;
+padding-bottom: 130px;
+}
+.btn-last{
+height: 50px;
+width: 150px;
+background-color: black;
+color: white;
+border: none;
+}
